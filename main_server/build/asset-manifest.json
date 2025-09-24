@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a0e0a381.css",
+    "main.js": "/static/js/main.00b02802.js",
+    "static/media/games2.png": "/static/media/games2.bf69c710e21a77c7efbc.png",
+    "static/media/players.png": "/static/media/players.cd3f7b5bdd2a65387efd.png",
+    "static/media/clubs.png": "/static/media/clubs.41e53f43b6a4ee849b8b.png",
+    "static/media/competitions.png": "/static/media/competitions.587bf1eb55312a2fdda4.png",
+    "static/media/logo-site.png": "/static/media/logo-site.173d8ef5f6f06c8dc7af.png",
+    "static/media/no-player-img.png": "/static/media/no-player-img.5c990eda7d618a7c439b.png",
+    "static/media/field.png": "/static/media/field.771c0056172e0d832899.png",
+    "index.html": "/index.html",
+    "main.a0e0a381.css.map": "/static/css/main.a0e0a381.css.map",
+    "main.00b02802.js.map": "/static/js/main.00b02802.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a0e0a381.css",
+    "static/js/main.00b02802.js"
+  ]
+}
